@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看片狂人官方_看片狂人官方入口_看片狂人官方影迷社区</title>
+<meta name="description" content="看片狂人官方影迷聚集地与片单社区，提供官方入口说明、每周片单、观影指南、影评日历与交流活动，陪伴每一位看片狂人看懂佳片。">
+<meta name="keywords" content="看片狂人官方,看片狂人官方入口,看片狂人官方社区,片单推荐,观影指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kanpiankuangren.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="看片狂人官方_看片狂人官方入口_看片狂人官方影迷社区">
+<meta property="og:description" content="看片狂人官方影迷社区：每周片单、深度影评、观影日历与影迷活动，官方信息一处查清。">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#123a5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "看片狂人官方",
+  "alternateName": "看片狂人官方社区",
+  "url": "https://www.kanpiankuangren.example/",
+  "description": "看片狂人官方影迷聚集地与片单社区，提供官方入口说明、每周片单、观影指南与影评日历。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "看片狂人官方",
+    "url": "https://www.kanpiankuangren.example/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=60"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kanpiankuangren.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a5c;
+  --brand-2:#1d6f8f;
+  --brand-3:#0e9aa7;
+  --accent:#f0a83c;
+  --accent-2:#e07a3f;
+  --ink:#152230;
+  --ink-2:#3b4c5e;
+  --ink-3:#667a8c;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --bg-2:#eaf2f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,92,.10);
+  --shadow-2:0 14px 40px rgba(18,58,92,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem)}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.15em}
+li{margin-bottom:.35em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:1.4px}
+.nav-toggle{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);cursor:pointer;
+}
+.nav-toggle span{display:block;height:2px;width:20px;margin-inline:auto;background:var(--brand);transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -12%,rgba(14,154,167,.30),transparent 62%),
+    radial-gradient(760px 380px at 4% 10%,rgba(240,168,60,.20),transparent 60%),
+    linear-gradient(150deg,#0e2c44,#123a5c 46%,#1a5573);
+  color:#eaf3f9;
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.8vw,1.12rem);color:#c8dceb;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#2a1a06;box-shadow:0 8px 22px rgba(224,122,63,.34)}
+.btn-primary:hover{transform:translateY(-2px);color:#2a1a06;box-shadow:0 12px 28px rgba(224,122,63,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.34);color:#eaf3f9}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem .9rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#a9c4d6}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.16)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure{position:relative}
+.hero-figure figcaption{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;
+  background:rgba(9,26,40,.72);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.6rem .8rem;font-size:.8rem;color:#d5e6f2;
+  backdrop-filter:blur(6px);
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-3);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.section-alt{background:var(--bg-2)}
+
+/* ---------- cards / grid ---------- */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-2);border-color:#bcd3e2}
+.card h3{color:var(--brand);margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7em}
+.card p:last-child{margin-bottom:0}
+.card .kicker{font-size:.74rem;font-weight:800;letter-spacing:1.4px;color:var(--accent-2)}
+
+.film-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2)}
+.film-card figure{margin:0;position:relative;overflow:hidden;background:#0e2c44}
+.film-card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.film-card:hover figure img{transform:scale(1.06)}
+.film-card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,58,92,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.film-body h3{font-size:1.06rem;margin:0}
+.film-body .meta{font-size:.8rem;color:var(--ink-3)}
+.film-body p{font-size:.92rem;color:var(--ink-2);margin:0}
+.film-actions{margin-top:auto;padding-top:.75rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip-btn:hover{background:#eef5fa;border-color:#bcd3e2;color:var(--brand)}
+.chip-btn.liked{background:#fdece4;border-color:#f0b79a;color:#b8461a}
+.chip-btn.saved{background:#e8f5f7;border-color:#9fd5dc;color:#0b6b78}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.4rem}
+.search-box{flex:1 1 240px;position:relative;min-width:200px}
+.search-box input{
+  width:100%;padding:.72rem 2.4rem .72rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 4px rgba(14,154,167,.14)}
+.search-box .hint-icon{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-status{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);background:#fff;
+}
+
+/* ---------- article list ---------- */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);margin-bottom:1.1rem;
+  transition:box-shadow .25s,border-color .25s;
+}
+.article:hover{box-shadow:var(--shadow-2);border-color:#bcd3e2}
+.article h3{color:var(--brand);font-size:1.12rem}
+.article .byline{font-size:.8rem;color:var(--ink-3);margin-bottom:.6em}
+.article p{color:var(--ink-2);font-size:.95rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.8rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- guide timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand-3),rgba(14,154,167,.15));
+}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-3);box-shadow:0 0 0 4px rgba(14,154,167,.12);
+}
+.timeline h3{font-size:1.04rem;color:var(--brand);margin-bottom:.25em}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f8fb}
+.faq-q .plus{font-size:1.25rem;color:var(--brand-3);transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- join / CTA ---------- */
+.cta{
+  background:linear-gradient(140deg,#0f3049,#123a5c 52%,#1b6683);
+  color:#e9f3f9;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1rem,3vw,2rem);align-items:center;
+  box-shadow:0 18px 44px rgba(18,58,92,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:#c2d9e8;margin-bottom:.6em}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  width:100%;padding:.78rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.10);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#a4c2d5}
+.cta-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(240,168,60,.18)}
+.cta-form small{color:#9fbcd0;font-size:.78rem}
+.form-msg{font-size:.86rem;color:var(--accent);min-height:1.3em}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0c2135;color:#a9c1d3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(1rem,3vw,2rem);
+  font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:1px}
+.site-footer a{color:#b7cddc}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding-top:1.1rem;font-size:.8rem;color:#7f9bb0}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(18,58,92,.34);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;transform:translateY(12px);z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-2);display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .site-header .wrap{position:static}
+  .header-inner{position:relative}
+}
+@media (max-width:600px){
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{align-items:stretch}
+  .article{padding:1.1rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="看片狂人官方 首页">
+        <span class="logo-mark" aria-hidden="true">KP</span>
+        <span>看片狂人官方<small>KANPIAN KUANGREN</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">官方定位</a></li>
+          <li><a href="#picks">本周片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#journal">影评日记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">影迷加入</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="tag">看片狂人官方 · 影迷自发聚集地</span>
+        <h1 id="hero-title">把好片看透，<em>看片狂人官方</em>陪你聊到片尾字幕</h1>
+        <p class="hero-lead">看片狂人官方是一个面向深度观影者的内容社区：每周整理可执行的片单、拆解镜头与叙事细节、记录真实的观影情绪，也把线下放映与交流的信息集中公开。无论你偏爱经典重看、院线新片，还是冷门佳作，这里都能找到同好与自己的节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本周片单</a>
+          <a class="btn btn-ghost" href="#guide">了解看片方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>年度精选片单条目</span></div>
+          <div><strong>36</strong><span>期深度影评专题</span></div>
+          <div><strong>12</strong><span>城市线下观影交流</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70"
+               alt="电影院内一排排座椅与银幕光线，呈现看片狂人官方影迷观影的现场氛围" loading="eager" width="1000" height="750">
+        </div>
+        <figcaption>每一次关灯后的两小时，都是看片狂人官方与影迷共享的沉浸时刻。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Official Position</span>
+        <h2 id="about-title">看片狂人官方是什么样的存在</h2>
+        <p>我们不做流水线式的“速食影评”，而是围绕观影前后两端建立秩序：看得准、看得懂、看得久。以下是看片狂人官方最核心的三项坚持。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="kicker">01 / 选片责任</span>
+          <h3>只推值得花时间的片子</h3>
+          <p>看片狂人官方每周更新片单时，会先看一轮完整素材，再决定是否入选。我们更愿意把名额留给那些看完之后仍会反复回想的作品，而不是热度最高的作品。</p>
+          <p>片单会标注适合的观看时段与情绪前提，帮助影迷在疲惫的夜晚也能选到合适的那一部。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">02 / 拆解能力</span>
+          <h3>把镜头语言讲成家常话</h3>
+          <p>深度影评并非术语堆砌。看片狂人官方的写作者会从构图、剪辑节奏、声音设计、人物动机四个角度出发，用生活里的比喻解释专业判断。</p>
+          <p>读完一篇影评，观众应该带走一点“下次知道该看哪里”的能力，而不是一串看不懂的形容词。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">03 / 社区秩序</span>
+          <h3>让讨论保持体面与耐心</h3>
+          <p>影迷社区的活力来自不同意见的碰撞。看片狂人官方对争论的底线是：可以激烈，但不攻击真人；可以剧透，但必须提前标注。</p>
+          <p>我们保留对内容的编辑责任，也尊重每一位参与者的表达权，让社区长时间地保持可持续的交流氛围。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" class="section-alt" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Picks</span>
+        <h2 id="picks-title">看片狂人官方本周片单</h2>
+        <p>本期片单共收录六部作品，覆盖经典重看、类型新作与冷门佳作。你可以按标签筛选，也可以用关键词搜索片名或导演；喜欢与收藏都会即时保存到当前会话。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="pickSearch" placeholder="搜索片名、导演或关键词…" aria-label="搜索片单">
+          <span class="hint-icon" aria-hidden="true">⌕</span>
+        </div>
+        <div class="tags" role="group" aria-label="按标签筛选片单">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="经典重看" aria-pressed="false">经典重看</button>
+          <button class="tag-btn" data-tag="类型新作" aria-pressed="false">类型新作</button>
+          <button class="tag-btn" data-tag="冷门佳作" aria-pressed="false">冷门佳作</button>
+          <button class="tag-btn" data-tag="纪录影像" aria-pressed="false">纪录影像</button>
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="pickGrid">
+
+        <article class="film-card" data-tag="经典重看" data-keywords="长夜将尽 经典重看 黑白摄影 悬疑 导演 林致远">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70"
+                 alt="黑白调性的老式放映机与胶片，对应看片狂人官方推荐经典重看片目的影像气质" loading="lazy" width="800" height="500">
+            <span class="badge">经典重看</span>
+          </figure>
+          <div class="film-body">
+            <h3>《长夜将尽》4K 修复版</h3>
+            <p class="meta">悬疑 · 黑白 · 修复放映 · 导演 林致远</p>
+            <p>修复让尘封的城市夜景重新显影。看片狂人官方建议留意中段那场长达七分钟的无声调度，它是整部影片的情绪转折点。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">86</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tag="类型新作" data-keywords="潮汐线 类型新作 科幻 城市 导演 周岚">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="夜色中的城市灯光与水面反射，呈现看片狂人官方推荐科幻新作的都市质感" loading="lazy" width="800" height="500">
+            <span class="badge">类型新作</span>
+          </figure>
+          <div class="film-body">
+            <h3>《潮汐线》</h3>
+            <p class="meta">科幻 · 城市寓言 · 院线上映 · 导演 周岚</p>
+            <p>一部把海平面上升写成私人记忆的作品。它的特效克制，真正有力的是那些被水淹过一半的街角与对话。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">134</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tag="冷门佳作" data-keywords="第十三个夏天 冷门佳作 家庭 成长 独立电影 导演 何牧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70"
+                 alt="午后阳光穿过窗户洒在室内，对应看片狂人官方片单中的家庭成长题材独立电影" loading="lazy" width="800" height="500">
+            <span class="badge">冷门佳作</span>
+          </figure>
+          <div class="film-body">
+            <h3>《第十三个夏天》</h3>
+            <p class="meta">家庭 · 成长 · 独立电影 · 导演 何牧</p>
+            <p>低成本不等于低完成度。全片用自然光与长镜头还原一个南方小镇的暑假，结尾那句台词值得反复听三遍。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">57</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tag="纪录影像" data-keywords="铁轨上的清晨 纪录影像 城市 纪实 导演 苏晚">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="清晨列车轨道上的光线与远方城市轮廓，对应看片狂人官方收录的城市纪实纪录影像" loading="lazy" width="800" height="500">
+            <span class="badge">纪录影像</span>
+          </figure>
+          <div class="film-body">
+            <h3>《铁轨上的清晨》</h3>
+            <p class="meta">纪录 · 城市纪实 · 导演 苏晚</p>
+            <p>摄影机跟随第一班通勤列车走了整整一百个小时。它不解释，只呈现，让观众自己在重复的日常里发现节奏。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">73</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tag="经典重看" data-keywords="雨夜放映室 经典重看 爱情 舞台 导演 陈砚">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70"
+                 alt="雨夜影院门口灯箱与湿润地面反光，对应看片狂人官方经典重看片单的爱情电影" loading="lazy" width="800" height="500">
+            <span class="badge">经典重看</span>
+          </figure>
+          <div class="film-body">
+            <h3>《雨夜放映室》</h3>
+            <p class="meta">爱情 · 舞台空间 · 导演 陈砚</p>
+            <p>全片几乎只发生在一间老影院里，却讲完了两个人二十年的关系史。看片狂人官方把它列为本季“最值得二刷”的第一次。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">98</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tag="类型新作" data-keywords="无人签收 类型新作 悬疑 公路 导演 郑凛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70"
+                 alt="公路尽头的地平线与低饱和天空，对应看片狂人官方推荐的公路悬疑新作" loading="lazy" width="800" height="500">
+            <span class="badge">类型新作</span>
+          </figure>
+          <div class="film-body">
+            <h3>《无人签收》</h3>
+            <p class="meta">悬疑 · 公路 · 导演 郑凛</p>
+            <p>把悬念放在一件始终没有送达的包裹上，节奏控制得很稳。适合在大屏幕与安静环境中观看，细节藏在环境音里。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">61</span></button>
+              <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="emptyState">没有找到匹配的片目，试着换一个关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guide-title">看片狂人官方的四步观影方法</h2>
+        <p>好片不是被“看过去”的，而是被“看进去”的。下面这条流程是看片狂人官方编辑团队长期使用的自检清单，适合任何一位想要提高观影质量的观众。</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <ol class="timeline">
+          <li>
+            <h3>第一步：入场前只记三件事</h3>
+            <p>片名、导演、时长。看片狂人官方不建议提前阅读长评与剧透。带着最少的信息进入观影状态，能让影片的第一印象更完整。</p>
+          </li>
+          <li>
+            <h3>第二步：观中留意一个“变化点”</h3>
+            <p>节奏、光线、配乐或人物关系，任选其一。找到一个明确的变化点，等于为整部影片建立了一把可以回看的标尺。</p>
+          </li>
+          <li>
+            <h3>第三步：散场后先说自己，再说电影</h3>
+            <p>先记录你的真实反应，再进入导演意图的分析。看片狂人官方认为，个人感受是判断的起点，而非需要被纠正的错误。</p>
+          </li>
+          <li>
+            <h3>第四步：隔天再想一次，再决定要不要二刷</h3>
+            <p>真正有余味的作品，会在隔天重新浮上来。若你仍能想起某个镜头，它就值得二刷；若毫无波澜，则说明信息已经回收完毕。</p>
+          </li>
+        </ol>
+
+        <div class="grid" style="gap:1.1rem">
+          <article class="card">
+            <h3>适合独自观影的时段</h3>
+            <p>工作日晚间十点之后，或周末清晨。看片狂人官方的片单编辑常在这个时间段重看经典，注意力更集中，情绪反馈也更准确。</p>
+          </article>
+          <article class="card">
+            <h3>适合结伴讨论的片目</h3>
+            <p>带有明确道德困境或开放结局的作品，最适合两到四人小范围讨论。讨论前约定不抢话，让每个人都有完整的表达时间。</p>
+          </article>
+          <article class="card">
+            <h3>如何写下第一条观影笔记</h3>
+            <p>三句话原则：一句写画面，一句写情绪，一句写疑问。控制篇幅能避免把笔记写成剧情复述，也能让后续回看更有效。</p>
+          </article>
+          <article class="card">
+            <h3>设备与环境的取舍</h3>
+            <p>不必追求极致的硬件。看片狂人官方更在意光线与声音的干净度：避免屏幕反光，避免外放夹杂环境噪声，观影体验会明显提升。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="section-alt" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Film Journal</span>
+        <h2 id="journal-title">影评日记与社区动态</h2>
+        <p>这里记录看片狂人官方编辑与影迷投稿的观影日常。每一篇都标注了观看时间与情绪状态，欢迎在文末点赞、收藏或复制链接分享给同好。</p>
+      </div>
+
+      <div class="grid" style="gap:0">
+
+        <article class="article">
+          <h3>重看《长夜将尽》：修复版让沉默有了重量</h3>
+          <p class="byline">看片狂人官方编辑部 · 2026 年 11 月 28 日 · 标签：经典重看</p>
+          <p>修复版最直观的改变是暗部层次。过去被压成一片黑的巷口，如今能看清墙面斑驳的纹理，人物在画面边缘的存在感也随之增强。看片狂人官方在二次整理素材时发现，导演其实一直把关键信息藏在画面的左下角，只是旧拷贝让它们消失了。这段七分钟的无声音轨段落，是全片最成功的留白：摄影机不动，人物也不动，但观众的心理时钟在走。如果你只打算看一次，建议选择修复版；如果你已经看过两遍以上，这次重看会发现它其实是一部关于“记忆被重新显影”的电影。</p>
+          <div class="article-actions">
+            <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">45</span></button>
+            <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            <button class="chip-btn copy-btn" data-type="copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>《潮汐线》的城市寓言：水线之下藏着什么</h3>
+          <p class="byline">看片狂人官方影评人 沈一舟 · 2026 年 11 月 24 日 · 标签：类型新作</p>
+          <p>很多观众把《潮汐线》当作灾难片的前传，其实它更接近一部城市回忆录。影片里的水位上升被处理得很慢，慢到几乎察觉不到，直到某个角色发现自己常去的面馆已经需要蹚水才能进去。看片狂人官方特别欣赏它对“日常消失”的处理方式：不靠特效奇观，而是用空间关系的改变来累积情绪。声音设计是另一处亮点，潮声始终保持在环境音的下层，像一条贯穿全片的延长音。结尾没有给出解决方案，这或许会引发争议，但正是这种未完成感，让影片在离场后仍然持续工作。</p>
+          <div class="article-actions">
+            <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">62</span></button>
+            <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            <button class="chip-btn copy-btn" data-type="copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>一次线下观影活动记录：十二个人，两个半小时</h3>
+          <p class="byline">看片狂人官方社区策划 顾南 · 2026 年 11 月 19 日 · 标签：社区活动</p>
+          <p>这场小规模放映选在城中一间旧书铺的二楼，场地只能容纳十二位观众。开场前看片狂人官方志愿者先说明了剧透规则，并发放了纸质观影笔记卡。影片结束后没有立刻散场，而是留出四十分钟自由讨论。最有趣的部分是，大家对角色的判断几乎完全分化：有人觉得主角是逃避，有人认为那是清醒。讨论没有结论，却没有人急着说服对方，这种耐心正是我们想维护的社区气质。活动结束时，有两位观众当场约定组成固定观影小组，这比任何数据都更让我们感到踏实。</p>
+          <div class="article-actions">
+            <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">38</span></button>
+            <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            <button class="chip-btn copy-btn" data-type="copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>十二月片单预告：适合冬夜的四类影片</h3>
+          <p class="byline">看片狂人官方片单组 · 2026 年 12 月 2 日 · 标签：片单预告</p>
+          <p>天气转冷之后，观众的耐心往往变长，这为长片提供了更合适的观看条件。看片狂人官方十二月片单会分为四类：适合独自观看的静谧长镜头作品、适合两人对谈的情感片、适合寒夜里提神的类型片，以及一组适合新手的入门经典。预告阶段我们会先放出导演与时长信息，完整片单将于下周上线。需要提醒的是，本期将有一部片长接近三小时的作品，建议提前安排好休息时间，避免在关键段落被打断。感兴趣的影迷可以先把本条加入收藏，片单更新后会第一时间同步。</p>
+          <div class="article-actions">
+            <button class="chip-btn like-btn" data-type="like">♡ 喜欢 <span class="num">90</span></button>
+            <button class="chip-btn save-btn" data-type="save">☆ 收藏</button>
+            <button class="chip-btn copy-btn" data-type="copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于看片狂人官方的常见问题</h2>
+        <p>以下问题由看片狂人官方编辑部根据影迷留言整理，点击即可展开阅读。若仍有疑问，欢迎通过页面底部的投稿与联系入口反馈。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看片狂人官方和普通影评号的区别是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>看片狂人官方更强调内容的结构性与可执行性。我们不仅给出一句结论，还会提供片单适用的观看时段、需要留意的段落，以及散场后可以讨论的问题。换言之，我们希望读者拿到的是一份可以真正用上的观影参考，而不是一份情绪化的推荐。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的作品适合什么水平的观众？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>每周片单会自然分层：有面向新观众入门的作品，也有需要一定观影经验才会觉得精彩的作品。每部影片卡片上都标注了类型与情绪基调，你可以先按标签筛选，再决定是否观看。看片狂人官方建议新手从标注“节奏清晰”的作品开始。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在社区里提交影评或参加线下活动？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>页面下方的加入表单即可完成投稿意向登记，填写你想写的片目与大致篇幅即可。线下活动信息会在影评日记栏目里公开，报名通常提前一周开放，名额有限时按登记顺序确认。看片狂人官方不会向参与者收取活动费用。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么影评中会提示剧透，而不是完全避免？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>深度影评必然涉及具体情节，完全回避会让分析流于表面。看片狂人官方的处理方式是在涉及关键剧情前给出明确提示，让没看过的读者可以选择跳读，看过的读者则能顺畅地获得完整分析。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的喜欢与收藏会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>当前的喜欢与收藏基于浏览器本地存储，保存在你的设备上，清理浏览器数据后会重置。我们这样设计是为了让影迷无需注册即可快速标记，同时避免不必要的个人数据收集。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入看片狂人官方，把下一部好片找出来</h2>
+          <p>留下你的观影偏好，我们会推送与你口味匹配的片单与活动通知。你也可以直接提交一篇影评投稿意向，编辑团队会在三个工作日内回复。</p>
+          <p>看片狂人官方承诺：不发送与观影无关的推销内容，任何时间都可以退订。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinName" style="color:#cfe2ef;font-size:.86rem">昵称</label>
+          <input id="joinName" name="name" type="text" placeholder="例如：夜场常客" autocomplete="nickname" required>
+          <label for="joinEmail" style="color:#cfe2ef;font-size:.86rem">常用邮箱</label>
+          <input id="joinEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit" style="width:100%;margin-top:.3rem">提交加入意向</button>
+          <small id="joinNote">提交即表示同意接收片单与活动通知。</small>
+          <p class="form-msg" id="joinMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>看片狂人官方</h3>
+        <p style="margin:.6em 0 0">看片狂人官方是面向深度观影者的内容与交流平台，持续提供每周片单、深度影评、观影方法与线下放映信息。我们相信，好电影值得被认真看完，也值得被认真讨论。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#about">官方定位</a></li>
+          <li><a href="#picks">本周片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#journal">影评日记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿与加入</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#picks">片单搜索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区约定</h3>
+        <ul>
+          <li>讨论就事论事，不攻击他人</li>
+          <li>涉及剧情请提前标注剧透</li>
+          <li>引用他人观点请说明来源</li>
+          <li>尊重不同观影口味与判断</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 看片狂人官方 · 影迷内容与片单社区</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 片单筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .film-card'));
+  var searchInput = document.getElementById('pickSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var statusEl = document.getElementById('filterStatus');
+  var emptyEl = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    statusEl.textContent = '当前显示 ' + visible + ' 部作品' + (currentTag === '全部' ? '' : '（标签：' + currentTag + '）') + (q ? '，关键词：' + searchInput.value.trim() : '');
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 喜欢 / 收藏 状态切换（本地保存） ---------- */
+  var storeKey = 'kpk_likes_saves_v1';
+  var state = {};
+  try{ state = JSON.parse(localStorage.getItem(storeKey) || '{}') || {}; }catch(e){ state = {}; }
+
+  function persist(){
+    try{ localStorage.setItem(storeKey, JSON.stringify(state)); }catch(e){}
+  }
+
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  var saveBtns = Array.prototype.slice.call(document.querySelectorAll('.save-btn'));
+
+  likeBtns.forEach(function(btn, i){
+    var numEl = btn.querySelector('.num');
+    var base = parseInt(numEl ? numEl.textContent : '0', 10) || 0;
+    var key = 'like-' + i;
+    if(state[key]){
+      btn.classList.add('liked');
+      if(numEl) numEl.textContent = base + 1;
+      btn.innerHTML = '♥ 已喜欢 <span class="num">' + (base + 1) + '</span>';
+    }
+    btn.addEventListener('click', function(){
+      var liked = !state[key];
+      state[key] = liked ? 1 : 0;
+      persist();
+      btn.classList.toggle('liked', liked);
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span class="num">' + (liked ? base + 1 : base) + '</span>';
+      showToast(liked ? '已标记喜欢，感谢你的判断' : '已取消喜欢');
+    });
+  });
+
+  saveBtns.forEach(function(btn, i){
+    var key = 'save-' + i;
+    if(state[key]){
+      btn.classList.add('saved');
+      btn.textContent = '★ 已收藏';
+    }
+    btn.addEventListener('click', function(){
+      var saved = !state[key];
+      state[key] = saved ? 1 : 0;
+      persist();
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在本页继续查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if(!btn) return;
+    var url = window.location.href.split('#')[0];
+    var origin = url;
+    var title = '看片狂人官方';
+    var done = function(){
+      showToast('链接已复制，分享给同好一起看片');
+      btn.textContent = '✓ 已复制';
+      setTimeout(function(){ btn.textContent = '⧉ 复制链接'; }, 1600);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(origin).then(done).catch(function(){
+        fallbackCopy(origin);
+        done();
+      });
+    }else{
+      fallbackCopy(origin);
+      done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 加入表单 ---------- */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('joinMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var email = document.getElementById('joinEmail').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!name){
+      msg.textContent = '请先填写一个昵称，方便社区称呼你。';
+      return;
+    }
+    if(!emailOk){
+      msg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      return;
+    }
+    msg.textContent = '已收到，' + name + '。片单与活动通知会发送到 ' + email + '。';
+    form.reset();
+    showToast('加入意向已提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
